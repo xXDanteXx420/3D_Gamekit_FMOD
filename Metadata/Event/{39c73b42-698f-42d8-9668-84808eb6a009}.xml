@@ -153,6 +153,9 @@
 		<property name="start">
 			<value>0.90000000000000002</value>
 		</property>
+		<property name="volume">
+			<value>-10</value>
+		</property>
 		<relationship name="fadeInCurve">
 			<destination>{8cea77e5-a89a-474b-86e3-3181a04377fe}</destination>
 		</relationship>
@@ -178,6 +181,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{aa436db4-aa2d-47b7-bc78-081c3b0616d7}">
+		<property name="volume">
+			<value>-10</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
