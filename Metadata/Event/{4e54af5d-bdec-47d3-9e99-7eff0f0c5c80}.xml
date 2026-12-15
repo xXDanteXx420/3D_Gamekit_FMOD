@@ -61,7 +61,7 @@ delayed by a few milliseconds to sync with in game animation</value>
 			<destination>{8635117c-3a5d-4549-a207-22f83f262c9a}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{e6aea6d8-f76f-4aac-9b14-fabad6566274}</destination>
+			<destination>{2fa5b9bf-dc74-486f-a705-3d0315b70c02}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{c9e73812-487e-47fe-ba49-ca980465b44f}" />

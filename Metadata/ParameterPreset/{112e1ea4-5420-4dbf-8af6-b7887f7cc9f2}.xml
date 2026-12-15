@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{112e1ea4-5420-4dbf-8af6-b7887f7cc9f2}">
+		<property name="name">
+			<value>ComboValue</value>
+		</property>
+		<relationship name="folder">
+			<destination>{94b2cd86-4026-4270-84f3-464d87610c52}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{74bac903-5544-4f6c-b3fa-14339eed8f67}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{74bac903-5544-4f6c-b3fa-14339eed8f67}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="minimum">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>5</value>
+		</property>
+		<property name="initialValue">
+			<value>1</value>
+		</property>
+	</object>
+</objects>
