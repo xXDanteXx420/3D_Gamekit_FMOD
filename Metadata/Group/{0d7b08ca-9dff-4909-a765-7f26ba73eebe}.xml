@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{0d7b08ca-9dff-4909-a765-7f26ba73eebe}">
+		<property name="name">
+			<value>boss</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{3d4bd210-c259-4867-b5b6-941396049967}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{377831dc-584f-4dae-9299-378047bf12d9}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{e6aea6d8-f76f-4aac-9b14-fabad6566274}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{3d4bd210-c259-4867-b5b6-941396049967}">
+		<relationship name="effects">
+			<destination>{fcac4c5d-ed39-45fb-8c21-809f52550337}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{377831dc-584f-4dae-9299-378047bf12d9}" />
+	<object class="MixerBusFader" id="{fcac4c5d-ed39-45fb-8c21-809f52550337}" />
+</objects>
