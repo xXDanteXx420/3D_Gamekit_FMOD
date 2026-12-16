@@ -61,7 +61,7 @@
 	</object>
 	<object class="EventAutomatableProperties" id="{3bb2ea1c-3792-468a-8bcc-0f62fb9640ec}">
 		<property name="maximumDistance">
-			<value>10</value>
+			<value>1000</value>
 		</property>
 	</object>
 	<object class="MarkerTrack" id="{fb646adb-b694-4fc2-bc97-ef2b8b0d6bfd}" />
@@ -101,9 +101,6 @@
 		</property>
 		<property name="length">
 			<value>0.33462585034013603</value>
-		</property>
-		<property name="playlistMode">
-			<value>1</value>
 		</property>
 		<relationship name="sounds">
 			<destination>{ae79e90f-d050-4ff3-ab76-ea31ef7f7e16}</destination>
