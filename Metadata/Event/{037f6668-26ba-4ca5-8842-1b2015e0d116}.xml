@@ -107,6 +107,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{fc2c1248-3778-41d4-ad36-6b5545bfd8c5}">
+		<property name="volume">
+			<value>-5.5</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{85f0b651-bee0-407f-bc71-6392ac448f94}</destination>
 		</relationship>
@@ -172,6 +175,12 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{f0c4fb7c-5622-4825-b892-bb7c3c21fae7}">
+		<property name="triggerProbabilityEnabled">
+			<value>true</value>
+		</property>
+		<property name="triggerProbability">
+			<value>59.5</value>
+		</property>
 		<property name="isAsync">
 			<value>true</value>
 		</property>
@@ -201,6 +210,12 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{279becab-121b-47bb-b405-8c0125af3c73}">
+		<property name="triggerProbabilityEnabled">
+			<value>true</value>
+		</property>
+		<property name="triggerProbability">
+			<value>60.5</value>
+		</property>
 		<property name="length">
 			<value>0.44</value>
 		</property>
@@ -294,6 +309,7 @@
 	<object class="MixerBusEffectChain" id="{36999a1d-7499-4e60-817d-9f03f649cade}">
 		<relationship name="effects">
 			<destination>{31b6f86e-7876-48f1-9d26-a117f1b56902}</destination>
+			<destination>{d9408aa8-abbf-4303-b7e3-ea96ec8844ea}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{f8a438d3-41e2-4f7f-b2ad-ea156b1ac80e}" />
@@ -322,5 +338,16 @@
 	<object class="SpatialiserEffect" id="{103f6284-cbe0-4303-b91e-f6c02d18d86f}" />
 	<object class="MixerBusFader" id="{09dac97a-a942-43b5-be74-62624123e430}" />
 	<object class="MixerBusFader" id="{31b6f86e-7876-48f1-9d26-a117f1b56902}" />
+	<object class="ThreeEQEffect" id="{d9408aa8-abbf-4303-b7e3-ea96ec8844ea}">
+		<property name="lowGain">
+			<value>-2.5</value>
+		</property>
+		<property name="midGain">
+			<value>-80</value>
+		</property>
+		<property name="highGain">
+			<value>-80</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{bc6384aa-3457-43f5-a2a9-c8e265bbcf6c}" />
 </objects>

@@ -154,6 +154,13 @@
 	</object>
 	<object class="MixerBusPanner" id="{7a6c6c11-c00b-43b0-905d-7fbd1a0e8c1c}" />
 	<object class="MixerBusFader" id="{cee0631d-8286-447e-86f4-d118ea0e05e5}" />
-	<object class="SpatialiserEffect" id="{ff7a24f2-7d1b-4c1f-9bc4-d6d6009f1580}" />
+	<object class="SpatialiserEffect" id="{ff7a24f2-7d1b-4c1f-9bc4-d6d6009f1580}">
+		<property name="extentMode">
+			<value>1</value>
+		</property>
+		<property name="soundSize">
+			<value>28</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{4263eda0-c03a-4121-9275-6bdedb38793a}" />
 </objects>
