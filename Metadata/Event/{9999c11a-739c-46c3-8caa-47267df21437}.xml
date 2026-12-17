@@ -5,7 +5,7 @@
 			<value>Magenta</value>
 		</property>
 		<property name="name">
-			<value>Avatar_Take_Damage_01</value>
+			<value>Avatar_Take_Damage</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>

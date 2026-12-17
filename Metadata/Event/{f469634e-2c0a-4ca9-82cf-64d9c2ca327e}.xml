@@ -5,10 +5,10 @@
 			<value>Cyan</value>
 		</property>
 		<property name="name">
-			<value>Boss_Lightning</value>
+			<value>Boss_Grenade</value>
 		</property>
 		<property name="outputFormat">
-			<value>0</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{e5418911-2e2d-46e9-aa73-80dd673577a9}</destination>
@@ -27,6 +27,9 @@
 		</relationship>
 		<relationship name="markerTracks">
 			<destination>{bffb740f-0614-4538-bbce-b3a259978ee3}</destination>
+		</relationship>
+		<relationship name="groupTracks">
+			<destination>{021e6a17-32c0-4002-9423-455a8d569087}</destination>
 		</relationship>
 		<relationship name="timeline">
 			<destination>{35666efa-4635-4590-b4a7-f401ee2aaafe}</destination>
@@ -56,12 +59,24 @@
 			<destination>{0d7b08ca-9dff-4909-a765-7f26ba73eebe}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{2556dfed-b72a-4ecd-8d08-fdf9dbc36ae5}" />
-	<object class="MarkerTrack" id="{bffb740f-0614-4538-bbce-b3a259978ee3}" />
-	<object class="Timeline" id="{35666efa-4635-4590-b4a7-f401ee2aaafe}">
-		<property name="isProxyEnabled">
-			<value>false</value>
+	<object class="EventAutomatableProperties" id="{2556dfed-b72a-4ecd-8d08-fdf9dbc36ae5}">
+		<property name="maximumDistance">
+			<value>80</value>
 		</property>
+	</object>
+	<object class="MarkerTrack" id="{bffb740f-0614-4538-bbce-b3a259978ee3}" />
+	<object class="GroupTrack" id="{021e6a17-32c0-4002-9423-455a8d569087}">
+		<relationship name="modules">
+			<destination>{24df9615-35bd-4312-95e2-7a6895dfb17c}</destination>
+		</relationship>
+		<relationship name="mixerGroup">
+			<destination>{59a35eaa-249f-481f-8996-c2ac941a91f9}</destination>
+		</relationship>
+	</object>
+	<object class="Timeline" id="{35666efa-4635-4590-b4a7-f401ee2aaafe}">
+		<relationship name="modules">
+			<destination>{24df9615-35bd-4312-95e2-7a6895dfb17c}</destination>
+		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{6e0c764a-ff66-436a-a8b8-ef674c576e0d}">
 		<relationship name="effectChain">
@@ -80,12 +95,55 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{24a5eb80-fb5a-4af7-b3ac-235bf94b6e8b}" />
+	<object class="SingleSound" id="{24df9615-35bd-4312-95e2-7a6895dfb17c}">
+		<property name="length">
+			<value>0.67566666666666664</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{5e0b022f-8cee-4cca-9c14-c227689efeba}</destination>
+		</relationship>
+	</object>
+	<object class="EventMixerGroup" id="{59a35eaa-249f-481f-8996-c2ac941a91f9}">
+		<property name="name">
+			<value>Shoot</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{3883baf8-19bf-46aa-beb1-d8a11c2683f8}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{e530c35a-b050-4a13-a09e-9fed6a2b972c}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{6e0c764a-ff66-436a-a8b8-ef674c576e0d}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusEffectChain" id="{9ef526c1-2a9e-48f5-b7fe-a90266d48d67}">
 		<relationship name="effects">
 			<destination>{962dc28d-e6a1-4559-8908-301e3038d88a}</destination>
+			<destination>{bee47aed-5494-488c-9f4e-449ffdc099f0}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{f1e03870-15dc-4e73-b1db-4cd5b5ab1941}" />
 	<object class="MixerBusFader" id="{ec270735-4d50-435a-b86c-be1bb70243ea}" />
+	<object class="MixerBusEffectChain" id="{3883baf8-19bf-46aa-beb1-d8a11c2683f8}">
+		<relationship name="effects">
+			<destination>{17c59d0e-8783-406b-a4f1-2cbc1013778f}</destination>
+			<destination>{3ac9d526-48e8-4fb2-ab8f-a0a121681e36}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{e530c35a-b050-4a13-a09e-9fed6a2b972c}" />
 	<object class="MixerBusFader" id="{962dc28d-e6a1-4559-8908-301e3038d88a}" />
+	<object class="SpatialiserEffect" id="{bee47aed-5494-488c-9f4e-449ffdc099f0}" />
+	<object class="MixerBusFader" id="{17c59d0e-8783-406b-a4f1-2cbc1013778f}" />
+	<object class="PitchShifterEffect" id="{3ac9d526-48e8-4fb2-ab8f-a0a121681e36}">
+		<property name="pitch">
+			<value>0.839999974</value>
+		</property>
+		<property name="fftSize">
+			<value>256</value>
+		</property>
+		<property name="overlap">
+			<value>1</value>
+		</property>
+	</object>
 </objects>
